@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wosch-wa",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "set -a; . ./.env; set +a; go build -o bin/wosch-wa ./cmd/server && exec ./bin/wosch-wa"],
+      "port": 8090
+    }
+  ]
+}
